@@ -1,0 +1,6 @@
+{
+  "name": "Sentinela AVC",
+  "description": "Plataforma clínica de deteção precoce de sinais de AVC e emergências por visão computacional na borda com encaminhamento hospitalar em tempo real.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
